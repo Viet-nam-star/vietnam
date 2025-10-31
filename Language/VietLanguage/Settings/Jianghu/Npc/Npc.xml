@@ -1,48 +1,48 @@
 <Texts Type="Other">
 	<List>
 		<Text Name="Npc_QiXia_1">
-			<LastName>Ngọt</LastName>
+			<LastName>Khúc</LastName>
 			<FristName>Minh</FristName>
 		</Text>
 		<Text Name="Npc_QiXia_2">
-			<LastName>Trăng</LastName>
-			<FristName>Nỗi buồn thanh khiết</FristName>
+			<LastName>Nguyệt</LastName>
+			<FristName>Thanh Sầu</FristName>
 		</Text>
 		<Text Name="Npc_QiXia_3">
-			<LastName>Rừng</LastName>
-			<FristName>Tư duy sâu sắc</FristName>
+			<LastName>Lâm</LastName>
+			<FristName>Tư Thâm</FristName>
 		</Text>
 		<Text Name="Npc_QiXia_4">
-			<LastName>Yên tĩnh</LastName>
-			<FristName>Đêm khuya</FristName>
+			<LastName>Tĩnh</LastName>
+			<FristName>Dạ Lãm</FristName>
 		</Text>
 		<Text Name="Npc_BaiMan_1">
-			<LastName>Hy vọng</LastName>
-			<FristName>Lạnh giá</FristName>
+			<LastName>Hi</LastName>
+			<FristName>Lãnh</FristName>
 		</Text>
 		<Text Name="Npc_BaiMan_2">
-			<LastName>Sơn mài</LastName>
-			<FristName>Vụng về</FristName>
+			<LastName>Sơn Mặc</LastName>
+			<FristName>Chuyết</FristName>
 		</Text>
 		<Text Name="Npc_BaiMan_3">
-			<LastName>Trắng</LastName>
-			<FristName>Lan trắng</FristName>
+			<LastName>Bạch</LastName>
+			<FristName>Lan</FristName>
 		</Text>
 		<Text Name="Npc_QiSha_1">
-			<LastName>Đỏ</LastName>
-			<FristName>Thu đỏ</FristName>
+			<LastName>Xích</LastName>
+			<FristName>Thu</FristName>
 		</Text>
 		<Text Name="Npc_QiSha_2">
 			<LastName>Tại</LastName>
-			<FristName>Nhiễm mực</FristName>
+			<FristName>Nhiễm Mặc</FristName>
 		</Text>
 		<Text Name="Npc_HeHuan_1">
-			<LastName>Thanh sạch</LastName>
-			<FristName>Lông vũ lan</FristName>
+			<LastName>Thanh</LastName>
+			<FristName>Vũ Lan</FristName>
 		</Text>
 		<Text Name="Npc_HeHuan_2">
-			<LastName>Đỏ thẫm</LastName>
-			<FristName>Sen</FristName>
+			<LastName>Tử Xích</LastName>
+			<FristName>Liên</FristName>
 		</Text>
 		<Text Name="Npc_QiQian_1">
 			<LastName>Chung Ly</LastName>
@@ -54,15 +54,15 @@
 		</Text>
 		<Text Name="Npc_ZiXiao_1">
 			<LastName>Thần Đồ</LastName>
-			<FristName>Nghỉ ngơi</FristName>
+			<FristName>Hiết</FristName>
 		</Text>
 		<Text Name="Npc_ZiXiao_2">
-			<LastName>Đắng cay</LastName>
-			<FristName>Cờ</FristName>
+			<LastName>Khổ</LastName>
+			<FristName>Kỳ</FristName>
 		</Text>
 		<Text Name="Npc_ZiXiao_3">
 			<LastName>Tần</LastName>
-			<FristName>Kiệt xuất</FristName>
+			<FristName>Kiệt</FristName>
 		</Text>
 		<Text Name="Npc_ZhengYi_1">
 			<LastName>Lý</LastName>
@@ -70,35 +70,35 @@
 		</Text>
 		<Text Name="Npc_ZhengYi_2">
 			<LastName>Diệp</LastName>
-			<FristName>Tuyết trắng</FristName>
+			<FristName>Tuyết</FristName>
 		</Text>
 		<Text Name="Npc_KunLun_1">
-			<LastName>Mùa</LastName>
-			<FristName>Kiếp nạn</FristName>
+			<LastName>Quý</LastName>
+			<FristName>Kiếp</FristName>
 		</Text>
 		<Text Name="Npc_KunLun_2">
-			<LastName>Rời đi</LastName>
+			<LastName>Ly</LastName>
 			<FristName>Yến</FristName>
 		</Text>
 		<Text Name="Npc_KunLun_3">
-			<LastName>Cổ xưa</LastName>
-			<FristName>Thông minh</FristName>
+			<LastName>Cổ</LastName>
+			<FristName>Trí</FristName>
 		</Text>
 		<Text Name="Npc_DanXia_1">
 			<LastName>Tô</LastName>
-			<FristName>Băng nhọn</FristName>
+			<FristName>Băng Nhận</FristName>
 		</Text>
 		<Text Name="Npc_DanXia_2">
 			<LastName>Tạ</LastName>
-			<FristName>Tư duy</FristName>
+			<FristName>Tư</FristName>
 		</Text>
 		<Text Name="Npc_DanXia_3">
 			<LastName>Hách</LastName>
-			<FristName>Rời đi</FristName>
+			<FristName>Ly</FristName>
 		</Text>
 		<Text Name="Npc_JiTian_1">
 			<LastName>Hà</LastName>
-			<FristName>Túc đạo</FristName>
+			<FristName>Túc Đạo</FristName>
 		</Text>
 		<Text Name="Npc_Shu_1">
 			<LastName>Ứng</LastName>
@@ -106,4 +106,3 @@
 		</Text>
 	</List>
 </Texts>
-

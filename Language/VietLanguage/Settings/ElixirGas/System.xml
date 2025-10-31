@@ -1,129 +1,128 @@
 <Texts Type="Other">
 	<List>
 		<Text Name="single_jin">
-			<Display>Metal Fullness</Display>
-			<Desc>Increase the metal element in the environment and the breakthrought rate of metal laws.</Desc>
+			<Display>Kim Khí Thịnh</Display>
+			<Desc>Tăng Kim Nguyên Tố trong môi trường và tỷ lệ đột phá công pháp hệ Kim.</Desc>
 		</Text>
 		<Text Name="single_mu">
-			<Display>Wood Fullness</Display>
-			<Desc>Increase the wood element in the environment and the breakthrought rate of wood laws.</Desc>
+			<Display>Mộc Khí Thịnh</Display>
+			<Desc>Tăng Mộc Nguyên Tố trong môi trường và tỷ lệ đột phá công pháp hệ Mộc.</Desc>
 		</Text>
 		<Text Name="single_shui">
-			<Display>Water Fullness</Display>
-			<Desc>Increase the water element in the environment and the breakthrought rate of water laws.</Desc>
+			<Display>Thủy Khí Thịnh</Display>
+			<Desc>Tăng Thủy Nguyên Tố trong môi trường và tỷ lệ đột phá công pháp hệ Thủy.</Desc>
 		</Text>
 		<Text Name="single_huo">
-			<Display>Fire Fullness</Display>
-			<Desc>Increase the fire element in the environment and the breakthrought rate of fire laws.</Desc>
+			<Display>Hỏa Khí Thịnh</Display>
+			<Desc>Tăng Hỏa Nguyên Tố trong môi trường và tỷ lệ đột phá công pháp hệ Hỏa.</Desc>
 		</Text>
 		<Text Name="single_tu">
-			<Display>Earth Fullness</Display>
-			<Desc>Increase the earth element in the environment and the breakthrought rate of earth laws.</Desc>
+			<Display>Thổ Khí Thịnh</Display>
+			<Desc>Tăng Thổ Nguyên Tố trong môi trường và tỷ lệ đột phá công pháp hệ Thổ.</Desc>
 		</Text>
 		<Text Name="jin_mu">
-			<Display>Lumber Booster</Display>
-			<Desc>Significantly increase the lumber and collection speed of disciples.</Desc>
+			<Display>Mộc Vượng</Display>
+			<Desc>Tăng đáng kể tốc độ đốn củi và thu thập của đệ tử môn phái.</Desc>
 		</Text>
 		<Text Name="jin_shui">
-			<Display>Art Booster</Display>
-			<Desc>Significantly increase the artisanry and sewing speed of disciples.</Desc>
+			<Display>Nghệ Thuật Vượng</Display>
+			<Desc>Tăng đáng kể tốc độ thợ thủ công và may vá của đệ tử môn phái.</Desc>
 		</Text>
 		<Text Name="jin_huo">
-			<Display>Mine Booster</Display>
-			<Desc>Significantly increase the mine yield of disciples.</Desc>
+			<Display>Khoáng Vượng</Display>
+			<Desc>Tăng đáng kể sản lượng khai thác của đệ tử môn phái.</Desc>
 		</Text>
 		<Text Name="jin_tu">
-			<Display>Mine Fullness</Display>
-			<Desc>Significantly increase the mine gain of disciples.</Desc>
+			<Display>Khoáng Khí Thịnh</Display>
+			<Desc>Tăng đáng kể lợi ích khai thác của đệ tử môn phái.</Desc>
 		</Text>
 		<Text Name="mu_shui">
-			<Display>Breeding</Display>
-			<Desc>Significantly increases the yield of sect disciples and the fertility of the sect's map</Desc>
+			<Display>Sinh Sôi</Display>
+			<Desc>Tăng đáng kể sản lượng của đệ tử môn phái và độ màu mỡ của bản đồ môn phái.</Desc>
 		</Text>
 		<Text Name="mu_huo">
-			<Display>Full Blaze</Display>
-			<Desc>Significantly increases the forging and cooking speed of sect disciples</Desc>
+			<Display>Hỏa Lực Toàn Phần</Display>
+			<Desc>Tăng đáng kể tốc độ rèn và nấu ăn của đệ tử môn phái.</Desc>
 		</Text>
 		<Text Name="mu_tu">
-			<Display>Stabilize</Display>
-			<Desc>Significantly increases the construction speed of sect disciples</Desc>
+			<Display>Ổn Định</Display>
+			<Desc>Tăng đáng kể tốc độ xây dựng của đệ tử môn phái.</Desc>
 		</Text>
 		<Text Name="shui_huo">
-			<Display>Waning Flame</Display>
-			<Desc>Significantly increases the disaster relief speed and success rate of sect disciples.</Desc>
+			<Display>Hỏa Suy</Display>
+			<Desc>Tăng đáng kể tốc độ và tỷ lệ thành công cứu trợ thiên tai của đệ tử môn phái.</Desc>
 		</Text>
 		<Text Name="shui_tu">
-			<Display>Overflow</Display>
-			<Desc>Significantly increases the expected healing effects and natural recovery of sect disciples</Desc>
+			<Display>Thổ Lộ</Display>
+			<Desc>Tăng đáng kể hiệu quả chữa bệnh dự kiến và phục hồi tự nhiên của đệ tử môn phái.</Desc>
 		</Text>
 		<Text Name="huo_tu">
-			<Display>Ashes</Display>
-			<Desc>Significantly increases the demolition speed and stonework speed of sect disciples</Desc>
+			<Display>Hỏa Tẫn</Display>
+			<Desc>Tăng đáng kể tốc độ phá dỡ và tốc độ thợ đá của đệ tử môn phái.</Desc>
 		</Text>
 		<Text Name="jin_mu_shui">
-			<Display>Exuberant</Display>
-			<Desc>Significantly increases the wood law matching of sect disciples</Desc>
+			<Display>Mộc Thịnh</Display>
+			<Desc>Tăng đáng kể mức độ phù hợp công pháp hệ Mộc của đệ tử môn phái.</Desc>
 		</Text>
 		<Text Name="jin_mu_huo">
-			<Display>Viridescent</Display>
-			<Desc>Significantly increases the alchemy yield of sect disciples</Desc>
+			<Display>Mộc Xanh Tốt</Display>
+			<Desc>Tăng đáng kể sản lượng luyện đan của đệ tử môn phái.</Desc>
 		</Text>
 		<Text Name="jin_mu_tu">
-			<Display>Dismal</Display>
-			<Desc>Significantly increases the cultivation speed, foundation building speed, and mental state value of sect disciples</Desc>
+			<Display>U Ám</Display>
+			<Desc>Tăng đáng kể tốc độ tu luyện, tốc độ Trúc Cơ và giá trị tâm cảnh của đệ tử môn phái.</Desc>
 		</Text>
 		<Text Name="jin_shui_huo">
-			<Display>Lucent</Display>
-			<Desc>Significantly increases the artifact refinement success rate of sect disciples</Desc>
+			<Display>Kim Rực Rỡ</Display>
+			<Desc>Tăng đáng kể tỷ lệ thành công luyện chế Pháp Bảo của đệ tử môn phái.</Desc>
 		</Text>
 		<Text Name="jin_shui_tu">
-			<Display>Cascade</Display>
-			<Desc>Significantly increases the water law matching of sect disciples</Desc>
+			<Display>Thủy Hoành Tráng</Display>
+			<Desc>Tăng đáng kể mức độ phù hợp công pháp hệ Thủy của đệ tử môn phái.</Desc>
 		</Text>
 		<Text Name="jin_huo_tu">
-			<Display>Lustrous</Display>
-			<Desc>Significantly increases the metal law matching of sect disciples</Desc>
+			<Display>Kim Sáng</Display>
+			<Desc>Tăng đáng kể mức độ phù hợp công pháp hệ Kim của đệ tử môn phái.</Desc>
 		</Text>
 		<Text Name="mu_shui_huo">
-			<Display>Fervent</Display>
-			<Desc>Significantly increases the fire law matching of sect disciples</Desc>
+			<Display>Hỏa Nóng Bỏng</Display>
+			<Desc>Tăng đáng kể mức độ phù hợp công pháp hệ Hỏa của đệ tử môn phái.</Desc>
 		</Text>
 		<Text Name="mu_shui_tu">
-			<Display>Equable</Display>
-			<Desc>Significantly increases the alchemy speed of sect disciples</Desc>
+			<Display>Bình Ổn</Display>
+			<Desc>Tăng đáng kể tốc độ luyện đan của đệ tử môn phái.</Desc>
 		</Text>
 		<Text Name="mu_huo_tu">
-			<Display>Grim</Display>
-			<Desc>Significantly increases the earth law matching of sect disciples</Desc>
+			<Display>Thổ Sâu Kín</Display>
+			<Desc>Tăng đáng kể mức độ phù hợp công pháp hệ Thổ của đệ tử môn phái.</Desc>
 		</Text>
 		<Text Name="shui_huo_tu">
-			<Display>Ardent</Display>
-			<Desc>Significantly increases the artifact forging speed of sect disciples</Desc>
+			<Display>Nhiệt Huyết</Display>
+			<Desc>Tăng đáng kể tốc độ rèn Pháp Bảo của đệ tử môn phái.</Desc>
 		</Text>
 		<Text Name="no_jin">
-			<Display>Metal Sever</Display>
-			<Desc>Increase the Metal damage reduction.(global)</Desc>
+			<Display>Kim Khí Khắc</Display>
+			<Desc>Tăng giảm sát thương hệ Kim. (toàn cục)</Desc>
 		</Text>
 		<Text Name="no_mu">
-			<Display>Wood Sever</Display>
-			<Desc>Increase Wood damage reduction.(global)</Desc>
+			<Display>Mộc Khí Khắc</Display>
+			<Desc>Tăng giảm sát thương hệ Mộc. (toàn cục)</Desc>
 		</Text>
 		<Text Name="no_shui">
-			<Display>Water Sever</Display>
-			<Desc>Increase Water damage reduction.(global)</Desc>
+			<Display>Thủy Khí Khắc</Display>
+			<Desc>Tăng giảm sát thương hệ Thủy. (toàn cục)</Desc>
 		</Text>
 		<Text Name="no_huo">
-			<Display>Fire Sever</Display>
-			<Desc>Increase Fire damage reduction.(global)</Desc>
+			<Display>Hỏa Khí Khắc</Display>
+			<Desc>Tăng giảm sát thương hệ Hỏa. (toàn cục)</Desc>
 		</Text>
 		<Text Name="no_tu">
-			<Display>Earth Sever</Display>
-			<Desc>Increase Earth attribute damage reduction.(global)</Desc>
+			<Display>Thổ Khí Khắc</Display>
+			<Desc>Tăng giảm sát thương thuộc tính Thổ. (toàn cục)</Desc>
 		</Text>
 		<Text Name="hunyuan">
-			<Display>Primordial</Display>
-			<Desc>Decrease attainment, increase learning speed.</Desc>
+			<Display>Hỗn Nguyên</Display>
+			<Desc>Giảm thành tựu, tăng tốc độ học tập.</Desc>
 		</Text>
 	</List>
 </Texts>
-
