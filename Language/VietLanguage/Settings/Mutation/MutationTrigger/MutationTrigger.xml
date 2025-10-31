@@ -1,0 +1,43 @@
+<Texts Type="Other">
+	<List>
+		<Text Name="Mutation_TaiShi">
+			<DisplayName>Thái Sơ</DisplayName>
+			<Desc>Bắt đầu một trò chơi mới với 3 sự kiện Hỗn Loạn Thiên Đạo (Heavenly Chaos) vĩnh viễn.</Desc>
+			<Trigger.StartGame.Extent.Desc>Một câu chuyện mới mở ra, Thái Đạo Thiên Đạo (Taishi Heavenly Dao) đang khuấy động...</Trigger.StartGame.Extent.Desc>
+		</Text>
+		<Text Name="Mutation_TaiZhong">
+			<DisplayName>Thái Trọng</DisplayName>
+			<Desc>Cứ mỗi 10/50/100 ngày, kích hoạt 1 Hỗn Loạn Thiên Đạo Bất Ổn/Âm Dương/Vĩnh Viễn.</Desc>
+			<Trigger.Time.Days.0.Extent.Desc>Thời gian trôi qua, một số thay đổi đã xảy ra trong thế giới...</Trigger.Time.Days.0.Extent.Desc>
+			<Trigger.Time.Days.1.Extent.Desc>Thời gian trôi qua, thế giới này đã trải qua những thay đổi...</Trigger.Time.Days.1.Extent.Desc>
+			<Trigger.Time.Days.2.Extent.Desc>Thời gian trôi qua, thế giới này trải qua những thay đổi mạnh mẽ...</Trigger.Time.Days.2.Extent.Desc>
+		</Text>
+		<Text Name="Mutation_TaiZhen">
+			<DisplayName>Thái Chân</DisplayName>
+			<Desc>Mỗi lần tăng 1 cấp danh vọng tông môn sẽ kích hoạt 1 Hỗn Loạn Thiên Đạo Âm Dương; cứ mỗi 6 lần kích hoạt sẽ dẫn đến 1 Hỗn Loạn Thiên Đạo Vĩnh Viễn.</Desc>
+			<TriggerInfo.Desc>Cấp tông môn tăng, kích hoạt Thái Chân Thiên Đạo</TriggerInfo.Desc>
+			<Trigger.School.Score.0.Extent.Desc>Danh vọng của [SCHOOL] đã tăng lên, kích hoạt Thái Chân Thiên Đạo...</Trigger.School.Score.0.Extent.Desc>
+			<Trigger.School.Score.1.Extent.Desc>Danh vọng của [SCHOOL] tăng đáng kể, nổi danh khắp thế giới, và bất ngờ kích hoạt Thái Chân, một trong những Thiên Đạo.</Trigger.School.Score.1.Extent.Desc>
+		</Text>
+		<Text Name="Mutation_TaiXu">
+			<DisplayName>Thái Hư</DisplayName>
+			<Desc>Mỗi lần đệ tử tông môn đột phá đều có cơ hội kích hoạt Hỗn Loạn Thiên Đạo một lần.</Desc>
+			<Trigger.StageLevelChange.LevelChangeInfos.0.Extent.Desc>[NPC] vừa bước lên con đường tiên đạo, kích hoạt Thái Hư Thiên Đạo...</Trigger.StageLevelChange.LevelChangeInfos.0.Extent.Desc>
+			<Trigger.StageLevelChange.LevelChangeInfos.1.Extent.Desc>Tu vi của [NPC] đã thăng tiến, kích hoạt Thái Hư Thiên Đạo...</Trigger.StageLevelChange.LevelChangeInfos.1.Extent.Desc>
+			<Trigger.StageLevelChange.LevelChangeInfos.2.Extent.Desc>[NPC] đã nhìn thấy đại đạo, gây ra một sự biến động bất thường trong Thái Hư Thiên Đạo...</Trigger.StageLevelChange.LevelChangeInfos.2.Extent.Desc>
+			<Trigger.StageLevelChange.LevelChangeInfos.3.Extent.Desc>[NPC] đạt được sự khai sáng và phi thăng, kích hoạt một sự hỗn loạn trong Thái Hư Thiên Đạo...</Trigger.StageLevelChange.LevelChangeInfos.3.Extent.Desc>
+		</Text>
+		<Text Name="Mutation_TaiXuan">
+			<DisplayName>Thái Huyền</DisplayName>
+			<Desc>Không thể tự chọn hiệu ứng của Hỗn Loạn Thiên Đạo Bất Ổn hoặc Âm Dương.</Desc>
+		</Text>
+		<Text Name="Mutation_TaiYi">
+			<DisplayName>Thái Nhất</DisplayName>
+			<Desc>Sau khi Hỗn Loạn Thiên Đạo Bất Ổn có hiệu lực, có cơ hội đặt lại một hiệu ứng.</Desc>
+		</Text>
+		<Text Name="Mutation_TaiJi">
+			<DisplayName>Thái Cực</DisplayName>
+			<Desc>Khi nhận được Hỗn Loạn Thiên Đạo Bất Ổn hoặc Âm Dương, mở rộng phạm vi ngẫu nhiên của các hiệu ứng hỗn loạn.</Desc>
+		</Text>
+	</List>
+</Texts>

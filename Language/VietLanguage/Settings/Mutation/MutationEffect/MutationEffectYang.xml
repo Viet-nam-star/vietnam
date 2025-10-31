@@ -1,0 +1,360 @@
+<Texts Type="Other">
+	<List>
+		<Text Name="Mutation_Effect_Yang_FoodsDropCoin">
+			<DisplayName>Ăn Ra Linh Thạch</DisplayName>
+			<Desc>Tất cả thức ăn có cơ hội rất thấp tạo ra Linh Thạch.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_FoodsDropCoin2">
+			<DisplayName>Ăn Ra Linh Thạch</DisplayName>
+			<Desc>Tất cả thức ăn có cơ hội nhỏ tạo ra Linh Thạch khi ăn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_FoodsDropCoin3">
+			<DisplayName>Ăn Ra Linh Thạch</DisplayName>
+			<Desc>Tất cả thức ăn có cơ hội cao tạo ra Linh Thạch.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_FaBaoSpecialAbility">
+			<DisplayName>Pháp Khí Đạt Hiệu Ứng</DisplayName>
+			<Desc>Đạt được một hiệu ứng pháp khí hiếm ngẫu nhiên khi hoàn thành một pháp khí.</Desc>
+			<Effects.0.SpecialAbilities.0.Desc>Tăng 80% sát thương lên mục tiêu thuộc tính Thổ.</Effects.0.SpecialAbilities.0.Desc>
+			<Effects.0.SpecialAbilities.1.Desc>Cứ mỗi 15 đòn tấn công, nó sẽ tấn công trực tiếp vào cơ thể tu sĩ, xuyên phá lá chắn và gây thêm sát thương.</Effects.0.SpecialAbilities.1.Desc>
+			<Effects.0.SpecialAbilities.2.Desc>Cứ mỗi 3 đòn tấn công, tạo ra 9 ảo ảnh gai nhọn kéo dài 3 giây.</Effects.0.SpecialAbilities.2.Desc>
+			<Effects.0.SpecialAbilities.3.Desc>Sức mạnh cơ bản của pháp khí tăng 1% cho mỗi 1 giây kiếm duy trì bay. Hiệu ứng sẽ bị xóa khi nó quay về.</Effects.0.SpecialAbilities.3.Desc>
+			<Effects.0.SpecialAbilities.4.Desc>Cứ mỗi 12 đòn tấn công lên cùng một pháp khí, nó có thể vô hiệu hóa mục tiêu trong một khoảng thời gian nhất định tương ứng với cấp độ của nó.</Effects.0.SpecialAbilities.4.Desc>
+			<Effects.0.SpecialAbilities.5.Desc>Cứ mỗi 1% Máu giảm, Sức mạnh Pháp khí tăng 5%.</Effects.0.SpecialAbilities.5.Desc>
+			<Effects.0.SpecialAbilities.6.Desc>Mỗi sinh vật bị giết sẽ tăng sức mạnh 10%, tối đa 36 cộng dồn. Hiệu ứng bị xóa nếu không hút máu trong 1 ngày.</Effects.0.SpecialAbilities.6.Desc>
+			<Effects.0.SpecialAbilities.7.Desc>Cứ mỗi 9 đòn tấn công sẽ thi triển một pháp thuật lên kẻ địch mục tiêu.</Effects.0.SpecialAbilities.7.Desc>
+			<Effects.0.SpecialAbilities.8.Desc>Cấp độ kỹ năng Phòng Hộ tăng 10.</Effects.0.SpecialAbilities.8.Desc>
+			<Effects.0.SpecialAbilities.9.Desc>Với cái giá bị vỡ, chống lại cái chết một lần và phục hồi tất cả sát thương đã nhận.</Effects.0.SpecialAbilities.9.Desc>
+			<Effects.0.SpecialAbilities.10.Desc>Người dùng càng gần giới hạn tuổi thọ tối đa, pháp khí sẽ càng mạnh.</Effects.0.SpecialAbilities.10.Desc>
+			<Effects.0.SpecialAbilities.11.Desc>10% sát thương gây ra sẽ được bổ sung vào Linh Khí của pháp khí.</Effects.0.SpecialAbilities.11.Desc>
+			<Effects.0.SpecialAbilities.12.Desc>Cứ mỗi 7 đòn tấn công, tạo ra một kiếm linh kéo dài 7 giây.</Effects.0.SpecialAbilities.12.Desc>
+			<Effects.0.SpecialAbilities.13.Desc>Cấp độ kỹ năng Pháp Thuật tăng 10.</Effects.0.SpecialAbilities.13.Desc>
+			<Effects.0.SpecialAbilities.14.Desc>Tăng 100% sát thương lên mục tiêu thuộc tính Mộc.</Effects.0.SpecialAbilities.14.Desc>
+			<Effects.0.SpecialAbilities.15.Desc>Tăng 100% sát thương lên mục tiêu thuộc tính Thổ.</Effects.0.SpecialAbilities.15.Desc>
+			<Effects.0.SpecialAbilities.16.Desc>Tăng 100% sát thương lên mục tiêu thuộc tính Hỏa.</Effects.0.SpecialAbilities.16.Desc>
+			<Effects.0.SpecialAbilities.17.Desc>Tăng 100% sát thương lên mục tiêu thuộc tính Kim.</Effects.0.SpecialAbilities.17.Desc>
+			<Effects.0.SpecialAbilities.18.Desc>Tăng 100% sát thương lên mục tiêu thuộc tính Thủy.</Effects.0.SpecialAbilities.18.Desc>
+			<Effects.0.SpecialAbilities.19.Desc>Bao quanh toàn bộ cơ thể, tập trung vào phòng thủ và sẽ không tấn công.</Effects.0.SpecialAbilities.19.Desc>
+			<Effects.0.SpecialAbilities.20.Desc>Cứ mỗi 10,000 Linh Khí tiêu thụ, sát thương tăng 10%, tối đa 1000%. Hiệu ứng bị đặt lại khi bổ sung Linh Khí cho pháp khí.</Effects.0.SpecialAbilities.20.Desc>
+			<Effects.0.SpecialAbilities.21.Desc>Cứ mỗi loại Linh Dược tiêu thụ, sức mạnh của nó tăng 5%.</Effects.0.SpecialAbilities.21.Desc>
+			<Effects.0.SpecialAbilities.22.Desc>Cứ mỗi 2 đòn tấn công, giảm 1 giây thời gian hồi chiêu kỹ năng.</Effects.0.SpecialAbilities.22.Desc>
+			<Effects.0.SpecialAbilities.23.Desc>Cấp độ kỹ năng Kiếm Thuật tăng 10.</Effects.0.SpecialAbilities.23.Desc>
+			<Effects.0.SpecialAbilities.24.Desc>Gây 1.5 lần sát thương khi chiến đấu chống lại các pháp khí khác.</Effects.0.SpecialAbilities.24.Desc>
+			<Effects.0.SpecialAbilities.25.Desc>Khi gây sát thương, có 10% cơ hội gây 5 lần sát thương.</Effects.0.SpecialAbilities.25.Desc>
+			<Effects.0.SpecialAbilities.26.Desc>Gây 1.5 lần sát thương khi tấn công trực tiếp vào cơ thể kẻ địch.</Effects.0.SpecialAbilities.26.Desc>
+			<Effects.0.SpecialAbilities.27.Desc>Khi tấn công trực tiếp vào cơ thể kẻ địch, có 1% cơ hội gây thêm sát thương bằng 30% Linh Khí hiện tại của mục tiêu.</Effects.0.SpecialAbilities.27.Desc>
+			<Effects.0.SpecialAbilities.28.Desc>Tăng căn bản Thưởng Sức Mạnh Pháp Khí của bạn thêm 30%.</Effects.0.SpecialAbilities.28.Desc>
+			<Effects.0.SpecialAbilities.29.Desc>Tăng căn bản Thưởng Linh Khí Pháp Khí của bạn thêm 30%.</Effects.0.SpecialAbilities.29.Desc>
+			<Effects.0.SpecialAbilities.30.Desc>Tăng căn bản Kháng Đẩy Lùi Pháp Khí của bạn thêm 30%.</Effects.0.SpecialAbilities.30.Desc>
+			<Effects.0.SpecialAbilities.31.Desc>Tăng căn bản Tốc Độ Quay Pháp Khí của bạn thêm 30%.</Effects.0.SpecialAbilities.31.Desc>
+			<Effects.0.SpecialAbilities.32.Desc>Tăng căn bản Tốc Độ Hồi Phục Linh Khí Pháp Khí của bạn thêm 30%.</Effects.0.SpecialAbilities.32.Desc>
+			<Effects.0.SpecialAbilities.33.Desc>Tăng căn bản Đẩy Lùi Pháp Khí của bạn thêm 30%.</Effects.0.SpecialAbilities.33.Desc>
+			<Effects.0.SpecialAbilities.34.Desc>Tăng căn bản Tốc Độ Bay Pháp Khí của bạn thêm 30%.</Effects.0.SpecialAbilities.34.Desc>
+			<Effects.0.SpecialAbilities.35.Desc>Sức mạnh đòn kiếm đầu tiên tăng 500%. Hiệu ứng bị đặt lại khi bổ sung Linh Khí cho pháp khí.</Effects.0.SpecialAbilities.35.Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_PlantIgnoreTemp">
+			<DisplayName>Thực Vật Bỏ Qua Điều Kiện Nhiệt Độ</DisplayName>
+			<Desc>Thực vật trong tông môn bỏ qua điều kiện nhiệt độ để phát triển.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Persuasion">
+			<Desc>Hơi tăng tỷ lệ thành công thuyết phục của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Persuasion2">
+			<Desc>Tăng tỷ lệ thành công thuyết phục của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Persuasion3">
+			<Desc>Tăng đáng kể tỷ lệ thành công thuyết phục của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_PuppetDropHPStop">
+			<Desc>Khôi lỗi ngừng bị suy giảm.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_1">
+			<Desc>Hơi tăng tốc độ hồi phục Linh Khí của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_2">
+			<Desc>Tăng tốc độ hồi phục Linh Khí của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_3">
+			<Desc>Tăng đáng kể tốc độ hồi phục Linh Khí của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_4">
+			<Desc>Tăng cường tốc độ tu luyện của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_5">
+			<Desc>Tăng đáng kể tốc độ tu luyện của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_6">
+			<Desc>Đệ tử tông môn ít bị đói hơn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_7">
+			<Desc>Đệ tử tông môn ít bị mệt mỏi hơn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_8">
+			<Desc>Đệ tử tông môn ít bị khát hơn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_9">
+			<Desc>Hơi tăng sức mạnh rào chắn Linh Khí của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_10">
+			<Desc>Tăng sức mạnh rào chắn Linh Khí cho đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_11">
+			<Desc>Hơi tăng xác suất đệ tử tông môn đột phá nút thắt cổ chai.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_12">
+			<Desc>Tăng xác suất đệ tử tông môn đột phá nút thắt cổ chai.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_13">
+			<Desc>Tăng đáng kể xác suất đệ tử tông môn đột phá nút thắt cổ chai.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_14">
+			<Desc>Hơi tăng khả năng bế cốc của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_15">
+			<Desc>Cải thiện khả năng bế cốc (kiêng ăn kiêng uống) của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_16">
+			<Desc>Tăng đáng kể khả năng bế cốc của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_17">
+			<Desc>Hơi giảm thưởng thành tựu (attainment bonus) của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_18">
+			<Desc>Giảm thưởng thành tựu của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_19">
+			<Desc>Giảm đáng kể thưởng thành tựu Đạo Đức (Dao merit bonus) của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_20">
+			<Desc>Hơi tăng giới hạn tuổi thọ của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_21">
+			<Desc>Tăng giới hạn tuổi thọ của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_22">
+			<Desc>Tăng đáng kể giới hạn tuổi thọ của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_23">
+			<Desc>Hơi tăng tốc độ di chuyển của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_24">
+			<Desc>Tăng tốc độ di chuyển của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_25">
+			<Desc>Tăng đáng kể tốc độ di chuyển của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_26">
+			<Desc>Tăng cường tốc độ Trúc Cơ (foundation building) của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_27">
+			<Desc>Tăng đáng kể tốc độ Trúc Cơ của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_28">
+			<Desc>Tăng cường tốc độ học tập của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_29">
+			<Desc>Tăng đáng kể tốc độ học tập của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_30">
+			<Desc>Hơi tăng tốc độ làm việc tổng thể của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_31">
+			<Desc>Tăng tốc độ làm việc tổng thể của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_32">
+			<Desc>Tăng đáng kể tốc độ làm việc tổng thể của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_33">
+			<Desc>Hơi tăng giá trị trạng thái tinh thần cơ bản của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_34">
+			<Desc>Tăng giá trị Trạng thái Tinh thần cơ bản của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_35">
+			<Desc>Tăng đáng kể giá trị trạng thái tinh thần cơ bản của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_36">
+			<Desc>Khả năng tải trận pháp của đệ tử tông môn đã được tăng đáng kể.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_37">
+			<Desc>Khả năng tải trận pháp của đệ tử tông môn đã được tăng đáng kể.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_40">
+			<Desc>Cấp kỹ năng Chiến Đấu của đệ tử tông môn +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_41">
+			<Desc>Cấp kỹ năng Chiến Đấu của đệ tử tông môn +1.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_42">
+			<Desc>Cấp kỹ năng Chiến Đấu của đệ tử tông môn tăng 2.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_43">
+			<Desc>Cấp kỹ năng Giao Tiếp của đệ tử tông môn +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_44">
+			<Desc>Cấp kỹ năng Giao Tiếp của đệ tử tông môn tăng 1.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_45">
+			<Desc>Cấp kỹ năng Giao Tiếp của đệ tử tông môn tăng 2.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_46">
+			<Desc>Cấp kỹ năng Nghệ Thuật (Artisanry) của đệ tử tông môn +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_47">
+			<Desc>Cấp kỹ năng Nghệ Thuật của đệ tử tông môn tăng 1.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_48">
+			<Desc>Cấp kỹ năng Nghệ Thuật của đệ tử tông môn +2.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_49">
+			<Desc>Cấp kỹ năng Khí Cảm (Qi Sense) của đệ tử tông môn +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_50">
+			<Desc>Cấp kỹ năng Khí Cảm của đệ tử tông môn tăng 1.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_51">
+			<Desc>Cấp kỹ năng Khí Cảm của đệ tử tông môn +2.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_52">
+			<Desc>Cấp kỹ năng Chế Tạo/Luyện Khí (Crafting/Artifact Crafting) của đệ tử tông môn +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_53">
+			<Desc>Cấp kỹ năng Chế Tạo/Luyện Khí của đệ tử [SCHOOL] +1.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_54">
+			<Desc>Cấp kỹ năng Chế Tạo/Luyện Khí của đệ tử tông môn +2.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_55">
+			<Desc>Cấp kỹ năng Y Thuật/Luyện Đan (Medicine/Alchemy Crafting) của đệ tử tông môn +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_56">
+			<Desc>Cấp kỹ năng Y Thuật/Luyện Đan của đệ tử tông môn +1.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_57">
+			<Desc>Cấp kỹ năng Y Thuật/Luyện Đan của đệ tử tông môn +2.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_58">
+			<Desc>Cấp kỹ năng Khí Đạo (Artifact Mastery) của đệ tử tông môn +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_59">
+			<Desc>Cấp kỹ năng Khí Đạo của đệ tử tông môn +1.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_60">
+			<Desc>Cấp kỹ năng Khí Đạo của đệ tử tông môn +2.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_61">
+			<Desc>Cấp kỹ năng Pháp Thuật (Spell) của đệ tử tông môn +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_62">
+			<Desc>Cấp kỹ năng Pháp Thuật của đệ tử tông môn +1.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_63">
+			<Desc>Cấp kỹ năng Pháp Thuật của đệ tử tông môn tăng 2.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_64">
+			<Desc>Cấp kỹ năng Phòng Hộ (Protection) của đệ tử tông môn +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_65">
+			<Desc>Cấp kỹ năng Phòng Hộ của đệ tử tông môn +1.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_66">
+			<Desc>Cấp kỹ năng Phòng Hộ của đệ tử tông môn tăng 2.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_67">
+			<Desc>Cấp kỹ năng Trận Pháp (Formation) của đệ tử tông môn +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_68">
+			<Desc>Cấp kỹ năng Trận Pháp của đệ tử tông môn tăng 1.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_69">
+			<Desc>Cấp kỹ năng Trận Pháp của đệ tử tông môn tăng 2.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_70">
+			<Desc>Cấp kỹ năng Khai Thác (Mining) của đệ tử tông môn +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_71">
+			<Desc>Cấp kỹ năng Khai Thác của đệ tử tông môn tăng 1.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_72">
+			<Desc>Cấp kỹ năng Khai Thác của đệ tử tông môn tăng 2.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_73">
+			<Desc>Cấp kỹ năng Trồng Trọt (Farming) của đệ tử tông môn +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_74">
+			<Desc>Cấp kỹ năng Trồng Trọt của đệ tử tông môn +1.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_75">
+			<Desc>Cấp kỹ năng Trồng Trọt của đệ tử tông môn +2.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_76">
+			<Desc>Cấp kỹ năng Xây Dựng (Construction) của đệ tử tông môn +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_77">
+			<Desc>Cấp kỹ năng Xây Dựng của đệ tử tông môn +1.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_78">
+			<Desc>Cấp kỹ năng Xây Dựng của đệ tử tông môn tăng 2.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_79">
+			<Desc>Cấp kỹ năng Nấu Nướng (Cooking) của đệ tử tông môn +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_80">
+			<Desc>Cấp kỹ năng Nấu Nướng của đệ tử tông môn +1.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_81">
+			<Desc>Cấp kỹ năng Nấu Nướng của đệ tử tông môn tăng 2.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_82">
+			<Desc>Sức hấp dẫn (charisma) của đệ tử tông môn tăng 10%.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_83">
+			<Desc>Sức hấp dẫn của đệ tử tông môn tăng 30%.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_84">
+			<Desc>Sức hấp dẫn của đệ tử tông môn tăng 50%.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_85">
+			<Desc>Trí lực (Intelligence) của đệ tử tông môn tăng 10%.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_86">
+			<Desc>Trí lực của đệ tử tông môn tăng 30%.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_87">
+			<Desc>Trí lực của đệ tử tông môn tăng 50%.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_88">
+			<Desc>Cơ duyên (opportunity) của đệ tử tông môn +10%.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_89">
+			<Desc>May mắn (luck) của đệ tử tông môn tăng 30%.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_90">
+			<Desc>May mắn của đệ tử tông môn tăng 50%.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_91">
+			<Desc>Cảm nhận (perception) của đệ tử tông môn tăng 10%.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_92">
+			<Desc>Cảm nhận của đệ tử tông môn +30%.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_93">
+			<Desc>Cảm nhận của đệ tử tông môn tăng 50%.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_94">
+			<Desc>Thể chất (constitution) của đệ tử tông môn tăng 10%.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_95">
+			<Desc>Thể chất của đệ tử tông môn +30%.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_96">
+			<Desc>Thể chất của đệ tử tông môn tăng 50%.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_97">
+			<Desc>Ngũ thuộc tính của đệ tử tông môn tăng 10%.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yang_Modifier_38">
+			<Desc>Ngũ thuộc tính của đệ tử tông môn tăng 30%.</Desc>
+		</Text>
+	</List>
+</Texts>

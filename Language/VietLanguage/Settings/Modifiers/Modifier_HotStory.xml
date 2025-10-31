@@ -1,0 +1,55 @@
+<Texts Type="Other">
+	<List>
+		<Text Name="HotStory_SocialContactLv">
+			<DisplayName>Tăng Khả Năng Lĩnh Hội Kỹ Năng Giao Tiếp</DisplayName>
+		</Text>
+		<Text Name="HotStory_MedicineLv">
+			<DisplayName>Tăng Khả Năng Lĩnh Hội Kỹ Năng Y Thuật</DisplayName>
+		</Text>
+		<Text Name="HotStory_CookingLv">
+			<DisplayName>Tăng Khả Năng Lĩnh Hội Kỹ Năng Nấu Nướng</DisplayName>
+		</Text>
+		<Text Name="HotStory_BuildingLv">
+			<DisplayName>Tăng Khả Năng Lĩnh Hội Kỹ Năng Kiến Trúc</DisplayName>
+		</Text>
+		<Text Name="HotStory_FarmingLv">
+			<DisplayName>Tăng Khả Năng Lĩnh Hội Kỹ Năng Trồng Trọt</DisplayName>
+		</Text>
+		<Text Name="HotStory_ManualLv">
+			<DisplayName>Tăng Khả Năng Lĩnh Hội Kỹ Năng Chế Tạo</DisplayName>
+		</Text>
+		<Text Name="HotStory_MiningLv">
+			<DisplayName>Tăng Khả Năng Lĩnh Hội Kỹ Năng Khai Thác</DisplayName>
+		</Text>
+		<Text Name="HotStory_ArtLv">
+			<DisplayName>Tăng Khả Năng Lĩnh Hội Kỹ Năng Nghệ Thuật</DisplayName>
+		</Text>
+		<Text Name="HotStory_QiLv">
+			<DisplayName>Tăng Khả Năng Lĩnh Hội Kỹ Năng Khí Cảm</DisplayName>
+		</Text>
+		<Text Name="HotStory_FabaoLv">
+			<DisplayName>Tăng Khả Năng Lĩnh Hội Kỹ Năng Khống Chế Pháp Bảo</DisplayName>
+		</Text>
+		<Text Name="HotStory_FightSkillLv">
+			<DisplayName>Tăng Khả Năng Lĩnh Hội Kỹ Năng Pháp Thuật</DisplayName>
+		</Text>
+		<Text Name="HotStory_MakeBigSuccess">
+			<DisplayName>Tăng Khả Năng Chế Tạo Thành Công</DisplayName>
+		</Text>
+		<Text Name="HotStory_BrokeningChance">
+			<DisplayName>Tăng Tỷ Lệ Đột Phá Bình Cảnh</DisplayName>
+		</Text>
+		<Text Name="HotStory_Ling">
+			<DisplayName>Tăng Giới Hạn Linh Khí</DisplayName>
+		</Text>
+		<Text Name="HotStory_DanNum">
+			<DisplayName>Tăng Sản Lượng Đan Dược</DisplayName>
+		</Text>
+		<Text Name="HotStory_FabaoQ">
+			<DisplayName>Tăng Chất Lượng Pháp Bảo</DisplayName>
+		</Text>
+		<Text Name="HotStory_FabaoR">
+			<DisplayName>Tăng Cấp Độ Pháp Bảo</DisplayName>
+		</Text>
+	</List>
+</Texts>

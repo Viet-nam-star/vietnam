@@ -1,0 +1,1099 @@
+<Texts Type="Other">
+	<List>
+		<Text Name="Modifier_Mutation_UnstableBase">
+			<DisplayName>Thiên Cơ Hỗn Loạn</DisplayName>
+			<Desc>Dưới ảnh hưởng của Thiên Cơ Hỗn Loạn, tất cả thuộc tính đều bị biến đổi.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_YinYangBase">
+			<DisplayName>Thiên Cơ Hỗn Loạn</DisplayName>
+			<Desc>Do Âm Dương Thiên Cơ Ấn, tất cả thuộc tính đều bị biến đổi tạm thời.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_ConstantBase">
+			<DisplayName>Thiên Cơ Hỗn Loạn</DisplayName>
+			<Desc>Bị ảnh hưởng bởi Thiên Cơ Cố Định, tất cả thuộc tính đều được điều chỉnh.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_BaseFive_1">
+			<Desc>Mị lực giảm 10%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_BaseFive_2">
+			<Desc>Mị lực giảm 30%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_BaseFive_3">
+			<Desc>Mị lực giảm 50%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_BaseFive_4">
+			<Desc>Trí Tuệ giảm 10%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_BaseFive_5">
+			<Desc>Trí Tuệ giảm 30%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_BaseFive_6">
+			<Desc>Trí Tuệ giảm 50%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_BaseFive_7">
+			<Desc>May Mắn giảm 10%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_BaseFive_8">
+			<Desc>May Mắn giảm 30%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_BaseFive_9">
+			<Desc>May Mắn giảm 50%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_BaseFive_10">
+			<Desc>Cảm Ngộ giảm 10%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_BaseFive_11">
+			<Desc>Cảm Ngộ giảm 30%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_BaseFive_12">
+			<Desc>Cảm Ngộ giảm 50%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_BaseFive_13">
+			<Desc>Thể Chất giảm 10%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_BaseFive_14">
+			<Desc>Thể Chất giảm 30%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_BaseFive_15">
+			<Desc>Thể Chất giảm 50%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_BaseFive_16">
+			<Desc>Năm Thuộc Tính Cơ Bản giảm 10%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_BaseFive_17">
+			<Desc>Tất cả Năm Thuộc Tính Cơ Bản giảm 30%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_BaseFive_1">
+			<Desc>Mị lực tăng 10%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_BaseFive_2">
+			<Desc>Mị lực tăng 30%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_BaseFive_3">
+			<Desc>Mị lực tăng 50%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_BaseFive_4">
+			<Desc>Trí Tuệ tăng 10%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_BaseFive_5">
+			<Desc>Trí Tuệ tăng 30%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_BaseFive_6">
+			<Desc>Trí Tuệ tăng 50%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_BaseFive_7">
+			<Desc>May Mắn tăng 10%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_BaseFive_8">
+			<Desc>May Mắn tăng 30%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_BaseFive_9">
+			<Desc>May Mắn tăng 50%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_BaseFive_10">
+			<Desc>Cảm Ngộ tăng 10%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_BaseFive_11">
+			<Desc>Cảm Ngộ tăng 30%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_BaseFive_12">
+			<Desc>Cảm Ngộ tăng 50%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_BaseFive_13">
+			<Desc>Thể Chất tăng 10%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_BaseFive_14">
+			<Desc>Thể Chất tăng 30%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_BaseFive_15">
+			<Desc>Thể Chất tăng 50%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_BaseFive_16">
+			<Desc>Năm Thuộc Tính Cơ Bản tăng 10%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_BaseFive_17">
+			<Desc>Tất cả Năm Thuộc Tính Cơ Bản tăng 30%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_LingAbsorbSpeed_1">
+			<Desc>Tốc độ hấp thụ Linh Khí tăng 75%.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_LingAbsorbSpeed_2">
+			<Desc>Hấp thụ Linh Khí tăng gấp ba lần.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_LingAbsorbSpeed_3">
+			<Desc>Tốc độ hấp thụ Linh Khí tăng 500%.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_LingAbsorbSpeed_1">
+			<Desc>Tốc độ hấp thụ Linh Khí giảm 75%.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_LingAbsorbSpeed_2">
+			<Desc>Tốc độ hấp thụ Linh Khí giảm 200%.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_LingAbsorbSpeed_3">
+			<Desc>Tốc độ hấp thụ Linh Khí giảm 500%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_NpcLingMaxValue_1">
+			<Desc>Tăng Giới hạn Linh Khí.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_NpcLingMaxValue_2">
+			<Desc>Tăng vừa phải Giới hạn Linh Khí.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_NpcLingMaxValue_3">
+			<Desc>Tăng đáng kể Giới hạn Linh Khí.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_NpcFight_ShieldConversionRate_1">
+			<Desc>Tăng nhẹ Sức mạnh Lá Chắn Linh Khí.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_NpcFight_ShieldConversionRate_2">
+			<Desc>Tăng cường Sức mạnh Lá Chắn Linh Khí</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_NpcFight_ShieldConversionRate_1">
+			<Desc>Suy yếu nhẹ Sức mạnh Lá Chắn Linh Khí</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_NpcFight_ShieldConversionRate_2">
+			<Desc>Suy yếu Sức mạnh Lá Chắn Linh Khí</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_MaxAge_1">
+			<Desc>Tăng nhẹ Giới hạn Tuổi Thọ</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_MaxAge_2">
+			<Desc>Tăng Giới hạn Tuổi Thọ</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_MaxAge_3">
+			<Desc>Tăng đáng kể Giới hạn Tuổi Thọ</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_MaxAge_1">
+			<Desc>Giảm nhẹ Giới hạn Tuổi Thọ</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_MaxAge_2">
+			<Desc>Giảm Giới hạn Tuổi Thọ</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_MaxAge_3">
+			<Desc>Giảm đáng kể Giới hạn Tuổi Thọ</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_PracticeRateAddPFromDan_1">
+			<Desc>Tăng nhẹ Tỷ lệ Đột Phá Bình Cảnh</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_PracticeRateAddPFromDan_2">
+			<Desc>Tăng Tỷ lệ Đột Phá Bình Cảnh</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_PracticeRateAddPFromDan_3">
+			<Desc>Tăng đáng kể Tỷ lệ Đột Phá Bình Cảnh</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_PracticeRateAddPFromDan_1">
+			<Desc>Giảm nhẹ Tỷ lệ Đột Phá Bình Cảnh</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_PracticeRateAddPFromDan_2">
+			<Desc>Giảm Tỷ lệ Đột Phá Bình Cảnh</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_DeepPracticeSpeedSpecialCoefficient_1">
+			<Desc>Tăng nhẹ Tốc độ Tu Luyện</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_DeepPracticeSpeedSpecialCoefficient_2">
+			<Desc>Tăng mạnh Tốc độ Tu Luyện</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_DeepPracticeSpeedSpecialCoefficient_1">
+			<Desc>Giảm nhẹ Tốc độ Tu Luyện</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_DeepPracticeSpeedSpecialCoefficient_2">
+			<Desc>Giảm mạnh Tốc độ Tu Luyện</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_MindStateBaseValue_1">
+			<Desc>Tăng nhẹ giá trị Tâm Cảnh cơ bản</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_MindStateBaseValue_2">
+			<Desc>Tăng giá trị Tâm Cảnh cơ bản</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_MindStateBaseValue_3">
+			<Desc>Tăng đáng kể giá trị Tâm Cảnh cơ bản</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_MindStateBaseValue_1">
+			<Desc>Giảm nhẹ giá trị Tâm Cảnh cơ bản</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_MindStateBaseValue_2">
+			<Desc>Giảm giá trị Tâm Cảnh cơ bản</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_MindStateBaseValue_3">
+			<Desc>Giảm đáng kể giá trị Tâm Cảnh cơ bản</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_NutritionWaterAutoRecover_1">
+			<Desc>Tự động phục hồi Mức Đói</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_NutritionConsumeConstant_1">
+			<Desc>Ít Đói hơn</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_NutritionConsumeConstant_1">
+			<Desc>Nhanh Đói hơn</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_FatigueConsumeConstant_1">
+			<Desc>Ít Mệt Mỏi hơn</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_FatigueConsumeConstant_1">
+			<Desc>Dễ Mệt Mỏi hơn</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_WaterConsumeConstant_1">
+			<Desc>Ít Khát Nước hơn</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_WaterConsumeConstant_1">
+			<Desc>Dễ Khát Nước hơn</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_MoveSpeed_1">
+			<Desc>Tăng nhẹ Tốc Độ Di Chuyển</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_MoveSpeed_2">
+			<Desc>Tăng Tốc Độ Di Chuyển</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_MoveSpeed_3">
+			<Desc>Tăng đáng kể Tốc Độ Di Chuyển</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_MoveSpeed_1">
+			<Desc>Giảm nhẹ Tốc Độ Di Chuyển</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_MoveSpeed_2">
+			<Desc>Giảm Tốc Độ Di Chuyển</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_MoveSpeed_3">
+			<Desc>Giảm đáng kể Tốc Độ Di Chuyển</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_GlobalEfficiency_1">
+			<Desc>Tăng nhẹ Hiệu Suất Công Việc Chung</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_GlobalEfficiency_2">
+			<Desc>Tăng Hiệu Suất Công Việc Chung</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_GlobalEfficiency_3">
+			<Desc>Tăng đáng kể Hiệu Suất Công Việc Chung</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_GlobalEfficiency_1">
+			<Desc>Giảm nhẹ Hiệu Suất Công Việc Chung</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_GlobalEfficiency_2">
+			<Desc>Giảm Hiệu Suất Công Việc Chung</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_GlobalEfficiency_3">
+			<Desc>Giảm đáng kể Hiệu Suất Công Việc Chung</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_IntelligenceSkillEXPConstant_1">
+			<Desc>Tăng Tốc Độ Học Hỏi</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_IntelligenceSkillEXPConstant_2">
+			<Desc>Tăng đáng kể Tốc Độ Học Hỏi</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_IntelligenceSkillEXPConstant_1">
+			<Desc>Giảm Tốc Độ Học Hỏi</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_IntelligenceSkillEXPConstant_2">
+			<Desc>Giảm đáng kể Tốc Độ Học Hỏi</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_AbilityLvAddV_1">
+			<Desc>Giảm nhẹ Thưởng Thành Tựu</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_AbilityLvAddV_2">
+			<Desc>Giảm Thưởng Thành Tựu</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_AbilityLvAddV_3">
+			<Desc>Giảm đáng kể Thưởng Thành Tựu</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_AbilityLvAddV_1">
+			<Desc>Tăng nhẹ Thưởng Thành Tựu</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_AbilityLvAddV_2">
+			<Desc>Tăng Thành Tựu</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_AbilityLvAddV_3">
+			<Desc>Tăng đáng kể Thưởng Thành Tựu</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_ComfyTMax_1">
+			<Desc>Tăng Khả năng Chịu Nhiệt Độ Cao</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_ComfyTMax_1">
+			<Desc>Giảm Khả năng Chịu Nhiệt Độ Cao</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_ComfyTMin_1">
+			<Desc>Tăng Khả năng Chịu Nhiệt Độ Thấp</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_ComfyTMin_1">
+			<Desc>Giảm Khả năng Chịu Nhiệt Độ Thấp</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_DanMake_1">
+			<Desc>Tốc độ, tỷ lệ thành công và sản lượng Luyện Đan tăng mạnh</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_DanMake_1">
+			<Desc>Tốc độ, tỷ lệ thành công và sản lượng Luyện Đan giảm mạnh</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_FabaoMake_1">
+			<Desc>Tăng đáng kể tốc độ, tỷ lệ thành công, cấp độ, chất lượng và cơ hội tạo ra Pháp Bảo khi Luyện Khí.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_FabaoMake_1">
+			<Desc>Giảm đáng kể tốc độ, tỷ lệ thành công, cấp độ, chất lượng và cơ hội tạo ra Pháp Bảo khi Luyện Khí.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Treatment_1">
+			<Desc>Tốc độ và hiệu quả Chữa Trị tăng đáng kể</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Treatment_1">
+			<Desc>Tốc độ và hiệu quả Chữa Trị giảm đáng kể</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Butcher_1">
+			<Desc>Tốc độ và sản lượng Mổ Xẻ tăng đáng kể</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Butcher_1">
+			<Desc>Tốc độ và sản lượng Mổ Xẻ giảm đáng kể</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Cooking_1">
+			<Desc>Tốc độ và Cấp Kỹ Năng Nấu Nướng tăng đáng kể.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Cooking_1">
+			<Desc>Tốc độ và Cấp Kỹ Năng Nấu Nướng giảm đáng kể.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_ConstructionSpeed_1">
+			<Desc>Tốc độ Xây Dựng &amp; Cấp Kỹ Năng Kiến Trúc tăng đáng kể</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_ConstructionSpeed_1">
+			<Desc>Tốc độ Xây Dựng &amp; Cấp Kỹ Năng Kiến Trúc giảm đáng kể</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Mining_1">
+			<Desc>Tốc độ và sản lượng Khai Thác tăng đáng kể</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Mining_1">
+			<Desc>Tốc độ và sản lượng Khai Thác giảm đáng kể</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Coolie_1">
+			<Desc>Tốc độ cứu trợ, dọn dẹp và di chuyển của Lao Công tăng mạnh</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Coolie_1">
+			<Desc>Tốc độ cứu trợ, dọn dẹp và di chuyển của Lao Công giảm mạnh</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_1">
+			<Desc>Cấp Kỹ Năng Chiến Đấu +1 (tăng giới hạn)</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_2">
+			<Desc>Cấp Kỹ Năng Chiến Đấu +1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_3">
+			<Desc>Cấp Kỹ Năng Chiến Đấu +2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_4">
+			<Desc>Cấp Kỹ Năng Giao Tiếp +1 (tăng giới hạn)</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_5">
+			<Desc>Cấp Kỹ Năng Giao Tiếp +1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_6">
+			<Desc>Cấp Kỹ Năng Giao Tiếp +2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_7">
+			<Desc>Cấp Kỹ Năng Thủ Công +1 (tăng giới hạn)</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_8">
+			<Desc>Cấp Kỹ Năng Thủ Công +1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_9">
+			<Desc>Cấp Kỹ Năng Thủ Công +2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_10">
+			<Desc>Cấp Kỹ Năng Cảm Ứng Khí +1 (tăng giới hạn)</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_11">
+			<Desc>Cấp Kỹ Năng Cảm Ứng Khí +1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_12">
+			<Desc>Cấp Kỹ Năng Cảm Ứng Khí +2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_13">
+			<Desc>Cấp Kỹ Năng Luyện Khí/Chế Tạo +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_14">
+			<Desc>Tăng Cấp Kỹ Năng Luyện Khí/Chế Tạo +1.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_15">
+			<Desc>Tăng Cấp Kỹ Năng Luyện Khí/Chế Tạo +2.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_16">
+			<Desc>Cấp Kỹ Năng Y Thuật/Luyện Đan +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_17">
+			<Desc>Cấp Kỹ Năng Y Thuật/Luyện Đan +1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_18">
+			<Desc>Tăng Cấp Kỹ Năng Y Thuật/Luyện Đan +2.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_19">
+			<Desc>Cấp Kỹ Năng Khống Chế Pháp Bảo +1 (tăng giới hạn)</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_20">
+			<Desc>Cấp Kỹ Năng Khống Chế Pháp Bảo +1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_21">
+			<Desc>Cấp Kỹ Năng Khống Chế Pháp Bảo +2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_22">
+			<Desc>Cấp Kỹ Năng Pháp Thuật +1 (tăng giới hạn)</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_23">
+			<Desc>Cấp Kỹ Năng Pháp Thuật +1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_24">
+			<Desc>Cấp Kỹ Năng Pháp Thuật +2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_25">
+			<Desc>Cấp Kỹ Năng Bảo Vệ +1 (tăng giới hạn)</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_26">
+			<Desc>Cấp Kỹ Năng Bảo Vệ +1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_27">
+			<Desc>Cấp Kỹ Năng Bảo Vệ +2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_28">
+			<Desc>Cấp Kỹ Năng Trận Pháp +1 (tăng giới hạn)</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_29">
+			<Desc>Cấp Kỹ Năng Trận Pháp +1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_30">
+			<Desc>Cấp Kỹ Năng Trận Pháp +2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_31">
+			<Desc>Cấp Kỹ Năng Khai Thác +1 (tăng giới hạn)</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_32">
+			<Desc>Cấp Kỹ Năng Khai Thác +1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_33">
+			<Desc>Cấp Kỹ Năng Khai Thác +2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_34">
+			<Desc>Cấp Kỹ Năng Trồng Trọt +1 (tăng giới hạn)</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_35">
+			<Desc>Cấp Kỹ Năng Trồng Trọt +1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_36">
+			<Desc>Cấp Kỹ Năng Trồng Trọt +2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_37">
+			<Desc>Cấp Kỹ Năng Kiến Trúc +1 (tăng giới hạn)</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_38">
+			<Desc>Cấp Kỹ Năng Kiến Trúc +1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_39">
+			<Desc>Cấp Kỹ Năng Kiến Trúc +2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_40">
+			<Desc>Cấp Kỹ Năng Nấu Nướng +1 (tăng giới hạn)</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_41">
+			<Desc>Cấp Kỹ Năng Nấu Nướng +1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Skills_42">
+			<Desc>Cấp Kỹ Năng Nấu Nướng +2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_1">
+			<Desc>Cấp Kỹ Năng Chiến Đấu -1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_2">
+			<Desc>Cấp Kỹ Năng Chiến Đấu -2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_3">
+			<Desc>Cấp Kỹ Năng Chiến Đấu -3</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_4">
+			<Desc>Cấp Kỹ Năng Giao Tiếp -1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_5">
+			<Desc>Cấp Kỹ Năng Giao Tiếp -2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_6">
+			<Desc>Cấp Kỹ Năng Giao Tiếp -3</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_7">
+			<Desc>Cấp Kỹ Năng Thủ Công -1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_8">
+			<Desc>Cấp Kỹ Năng Thủ Công -2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_9">
+			<Desc>Cấp Kỹ Năng Thủ Công -3</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_10">
+			<Desc>Cấp Kỹ Năng Cảm Ứng Khí -1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_11">
+			<Desc>Cấp Kỹ Năng Cảm Ứng Khí -2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_12">
+			<Desc>Cấp Kỹ Năng Cảm Ứng Khí -3</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_13">
+			<Desc>Giảm Cấp Kỹ Năng Luyện Khí/Chế Tạo -1.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_14">
+			<Desc>Cấp Kỹ Năng Luyện Khí/Chế Tạo -2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_15">
+			<Desc>Giảm Cấp Kỹ Năng Luyện Khí/Chế Tạo -3.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_16">
+			<Desc>Giảm Cấp Kỹ Năng Y Thuật/Luyện Đan -1.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_17">
+			<Desc>Giảm Cấp Kỹ Năng Y Thuật/Luyện Đan -2.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_18">
+			<Desc>Cấp Kỹ Năng Y Thuật/Luyện Đan -3</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_19">
+			<Desc>Cấp Kỹ Năng Khống Chế Pháp Bảo -1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_20">
+			<Desc>Cấp Kỹ Năng Khống Chế Pháp Bảo -2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_21">
+			<Desc>Cấp Kỹ Năng Khống Chế Pháp Bảo -3</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_22">
+			<Desc>Cấp Kỹ Năng Pháp Thuật -1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_23">
+			<Desc>Cấp Kỹ Năng Pháp Thuật -2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_24">
+			<Desc>Cấp Kỹ Năng Pháp Thuật -3</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_25">
+			<Desc>Cấp Kỹ Năng Bảo Vệ -1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_26">
+			<Desc>Cấp Kỹ Năng Bảo Vệ -2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_27">
+			<Desc>Cấp Kỹ Năng Bảo Vệ -3</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_28">
+			<Desc>Cấp Kỹ Năng Trận Pháp -1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_29">
+			<Desc>Cấp Kỹ Năng Trận Pháp -2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_30">
+			<Desc>Cấp Kỹ Năng Trận Pháp -3</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_31">
+			<Desc>Cấp Kỹ Năng Khai Thác -1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_32">
+			<Desc>Cấp Kỹ Năng Khai Thác -2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_33">
+			<Desc>Cấp Kỹ Năng Khai Thác -3</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_34">
+			<Desc>Cấp Kỹ Năng Trồng Trọt -1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_35">
+			<Desc>Cấp Kỹ Năng Trồng Trọt -2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_36">
+			<Desc>Cấp Kỹ Năng Trồng Trọt -3</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_37">
+			<Desc>Cấp Kỹ Năng Kiến Trúc -1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_38">
+			<Desc>Cấp Kỹ Năng Kiến Trúc -2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_39">
+			<Desc>Cấp Kỹ Năng Kiến Trúc -3</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_40">
+			<Desc>Cấp Kỹ Năng Nấu Nướng -1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_41">
+			<Desc>Cấp Kỹ Năng Nấu Nướng -2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_Skills_42">
+			<Desc>Cấp Kỹ Năng Nấu Nướng -3</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_Quenching_1">
+			<Desc>Tốc độ Luyện Thể và xác suất Tiến Hóa Cấp Cao tăng đáng kể.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_ZhenEnginePower_1">
+			<Desc>Tăng Sức Chịu Tải Trận Pháp</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_ZhenEnginePower_2">
+			<Desc>Tăng đáng kể Sức Chịu Tải Trận Pháp</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_ZhenEnginePower_1">
+			<Desc>Giảm Sức Chịu Tải Trận Pháp</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_ShieldResistance_1">
+			<Desc>Tăng Kháng Sát Thương Tất Cả Thuộc Tính</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_ShieldResistance_2">
+			<Desc>Tăng Kháng Sát Thương Kim</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_ShieldResistance_3">
+			<Desc>Tăng Kháng Sát Thương Mộc</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_ShieldResistance_4">
+			<Desc>Tăng Kháng Sát Thương Thủy</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_ShieldResistance_5">
+			<Desc>Tăng Kháng Sát Thương Hỏa</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_ShieldResistance_6">
+			<Desc>Tăng Kháng Sát Thương Thổ</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_ShieldResistance_1">
+			<Desc>Giảm Kháng Sát Thương Tất Cả Thuộc Tính</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_ShieldResistance_2">
+			<Desc>Giảm Kháng Sát Thương Kim</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_ShieldResistance_3">
+			<Desc>Giảm Kháng Sát Thương Mộc</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_ShieldResistance_4">
+			<Desc>Giảm Kháng Sát Thương Thủy</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_ShieldResistance_5">
+			<Desc>Giảm Kháng Sát Thương Hỏa</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_ShieldResistance_6">
+			<Desc>Giảm Kháng Sát Thương Thổ</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_BasepracticeSpeed_1">
+			<Desc>Tăng Tốc Độ Luyện Căn Cơ</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yang_BasepracticeSpeed_2">
+			<Desc>Tăng đáng kể Tốc Độ Luyện Căn Cơ</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_BasepracticeSpeed_1">
+			<Desc>Giảm Tốc Độ Luyện Căn Cơ</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Yin_BasepracticeSpeed_2">
+			<Desc>Giảm mạnh Tốc Độ Luyện Căn Cơ</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_BaseFive_1">
+			<Desc>Mị lực tăng 10%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_BaseFive_2">
+			<Desc>Mị lực tăng 20%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_BaseFive_3">
+			<Desc>Mị lực tăng 30%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_BaseFive_4">
+			<Desc>Trí Tuệ tăng 10%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_BaseFive_5">
+			<Desc>Trí Tuệ tăng 20%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_BaseFive_6">
+			<Desc>Trí Tuệ tăng 30%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_BaseFive_7">
+			<Desc>May Mắn tăng 10%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_BaseFive_8">
+			<Desc>May Mắn tăng 20%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_BaseFive_9">
+			<Desc>May Mắn tăng 30%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_BaseFive_10">
+			<Desc>Cảm Ngộ tăng 10%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_BaseFive_11">
+			<Desc>Cảm Ngộ tăng 20%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_BaseFive_12">
+			<Desc>Cảm Ngộ tăng 30%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_BaseFive_13">
+			<Desc>Thể Chất tăng 10%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_BaseFive_14">
+			<Desc>Thể Chất tăng 20%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_BaseFive_15">
+			<Desc>Thể Chất tăng 30%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_BaseFive_16">
+			<Desc>Năm Thuộc Tính Cơ Bản tăng 10%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_LingAbsorbSpeed_1">
+			<Desc>Tăng nhẹ tốc độ hấp thụ Linh Khí.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_LingAbsorbSpeed_2">
+			<Desc>Tăng tốc độ hấp thụ Linh Khí</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_LingAbsorbSpeed_3">
+			<Desc>Tăng mạnh tốc độ hấp thụ Linh Khí.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_NpcLingMaxValue_1">
+			<Desc>Tăng giới hạn Linh khí cơ bản lên 10%</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_NpcFight_ShieldConversionRate_1">
+			<Desc>Điều chỉnh Sức mạnh Lá Chắn Linh Khí</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_MaxAge_1">
+			<Desc>Điều chỉnh Giới hạn Tuổi Thọ</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_PracticeRateAddPFromDan_1">
+			<Desc>Điều chỉnh Tỷ lệ Đột Phá Bình Cảnh</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_DeepPracticeSpeedSpecialCoefficient_1">
+			<Desc>Điều chỉnh Tốc độ Tu Luyện</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_MindStateBaseValue_1">
+			<Desc>Điều chỉnh giá trị Tâm Cảnh cơ bản</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_NutritionWaterAutoRecover_1">
+			<Desc>Cải thiện nhẹ khả năng Kiêng Thực/Thủy, tự động phục hồi độ no.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_NutritionWaterAutoRecover_2">
+			<Desc>Tăng cường khả năng Kiêng Thực/Thủy, tự động phục hồi độ no.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_NutritionWaterAutoRecover_3">
+			<Desc>Cải thiện mạnh khả năng Kiêng Thực/Thủy, tự động phục hồi độ no.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_NutritionConsumeConstant_1">
+			<Desc>Điều chỉnh Tốc độ Đói</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_FatigueConsumeConstant_1">
+			<Desc>Điều chỉnh Tốc độ Mệt Mỏi</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_WaterConsumeConstant_1">
+			<Desc>Điều chỉnh Tốc độ Tiêu Thụ Nước</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_MoveSpeed_1">
+			<Desc>Điều chỉnh Tốc Độ Di Chuyển</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_GlobalEfficiency_1">
+			<Desc>Điều chỉnh Hiệu Suất Công Việc</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_NeckCountdownAddV_1">
+			<Desc>Trì Hoãn Thiên Kiếp</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_IntelligenceSkillEXPConstant_1">
+			<Desc>Điều chỉnh Tốc Độ Học Hỏi</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_IntelligenceSkillEXPConstant_2">
+			<Desc>Điều chỉnh Tốc Độ Học Hỏi</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_IntelligenceSkillEXPConstant_3">
+			<Desc>Điều chỉnh Tốc Độ Học Hỏi</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_InspirationCoefficient_1">
+			<Desc>Dễ Cảm Ngộ hơn</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_ComfyTMax_1">
+			<Desc>Tăng Khả năng Chịu Nhiệt Độ Cao</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_ComfyTMin_1">
+			<Desc>Tăng Khả năng Chịu Nhiệt Độ Thấp</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_DanMake_1">
+			<Desc>Tốc độ, tỷ lệ thành công và sản lượng Luyện Đan tăng mạnh</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_FabaoMake_1">
+			<Desc>Tăng đáng kể tốc độ, tỷ lệ thành công, cấp độ, chất lượng và cơ hội tạo ra Pháp Bảo khi Luyện Khí.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Treatment_1">
+			<Desc>Tốc độ và hiệu quả Chữa Trị tăng đáng kể</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Butcher_1">
+			<Desc>Tốc độ và sản lượng Mổ Xẻ tăng đáng kể</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Cooking_1">
+			<Desc>Tăng đáng kể tốc độ Nấu Nướng</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Handwork_1">
+			<Desc>Tốc độ cắt đá, rèn, chế tạo, may và thưởng chất lượng Thủ Công tăng mạnh.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_ConstructionSpeed_1">
+			<Desc>Tốc độ Xây Dựng tăng mạnh</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_PlantWork_1">
+			<Desc>Tăng đáng kể tốc độ trồng, thu hoạch, cắt và sản lượng Trồng Trọt.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Mining_1">
+			<Desc>Tốc độ và sản lượng Khai Thác tăng đáng kể</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Coolie_1">
+			<Desc>Tốc độ cứu trợ, dọn dẹp và di chuyển của Lao Công tăng mạnh</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Experience_1">
+			<Desc>Tốc độ phi hành, hệ số danh vọng, tốc độ thăm dò và giá trị tàng hình khi Thám Hiểm tăng đáng kể.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_1">
+			<Desc>Cấp Kỹ Năng Chiến Đấu +1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_2">
+			<Desc>Cấp Kỹ Năng Chiến Đấu +2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_3">
+			<Desc>Cấp Kỹ Năng Chiến Đấu +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_4">
+			<Desc>Cấp Kỹ Năng Giao Tiếp +1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_5">
+			<Desc>Cấp Kỹ Năng Giao Tiếp +2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_6">
+			<Desc>Cấp Kỹ Năng Giao Tiếp +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_7">
+			<Desc>Cấp Kỹ Năng Thủ Công +1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_8">
+			<Desc>Cấp Kỹ Năng Thủ Công +2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_9">
+			<Desc>Cấp Kỹ Năng Thủ Công +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_10">
+			<Desc>Cấp Kỹ Năng Cảm Ứng Khí +1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_11">
+			<Desc>Cấp Kỹ Năng Cảm Ứng Khí +2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_12">
+			<Desc>Cấp Kỹ Năng Cảm Ứng Khí +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_13">
+			<Desc>Cấp Kỹ Năng Luyện Khí/Chế Tạo +1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_14">
+			<Desc>Cấp Kỹ Năng Luyện Khí/Chế Tạo +2.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_15">
+			<Desc>Cấp Kỹ Năng Luyện Khí/Chế Tạo +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_16">
+			<Desc>Cấp Kỹ Năng Y Thuật/Luyện Đan +1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_17">
+			<Desc>Cấp Kỹ Năng Y Thuật/Luyện Đan +2.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_18">
+			<Desc>Cấp Kỹ Năng Y Thuật/Luyện Đan +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_19">
+			<Desc>Cấp Kỹ Năng Khống Chế Pháp Bảo +1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_20">
+			<Desc>Cấp Kỹ Năng Khống Chế Pháp Bảo +2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_21">
+			<Desc>Cấp Kỹ Năng Khống Chế Pháp Bảo +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_22">
+			<Desc>Cấp Kỹ Năng Pháp Thuật +1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_23">
+			<Desc>Cấp Kỹ Năng Pháp Thuật +2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_24">
+			<Desc>Cấp Kỹ Năng Pháp Thuật +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_25">
+			<Desc>Cấp Kỹ Năng Bảo Vệ +1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_26">
+			<Desc>Cấp Kỹ Năng Bảo Vệ +2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_27">
+			<Desc>Cấp Kỹ Năng Bảo Vệ +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_28">
+			<Desc>Cấp Kỹ Năng Trận Pháp +1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_29">
+			<Desc>Cấp Kỹ Năng Trận Pháp +2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_30">
+			<Desc>Cấp Kỹ Năng Trận Pháp +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_31">
+			<Desc>Cấp Kỹ Năng Khai Thác +1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_32">
+			<Desc>Cấp Kỹ Năng Khai Thác +2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_33">
+			<Desc>Cấp Kỹ Năng Khai Thác +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_34">
+			<Desc>Cấp Kỹ Năng Trồng Trọt +1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_35">
+			<Desc>Cấp Kỹ Năng Trồng Trọt +2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_36">
+			<Desc>Cấp Kỹ Năng Trồng Trọt +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_37">
+			<Desc>Cấp Kỹ Năng Kiến Trúc +1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_38">
+			<Desc>Cấp Kỹ Năng Kiến Trúc +2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_39">
+			<Desc>Cấp Kỹ Năng Kiến Trúc +1 (tăng giới hạn)</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_40">
+			<Desc>Cấp Kỹ Năng Nấu Nướng +1</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_41">
+			<Desc>Cấp Kỹ Năng Nấu Nướng +2</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Skills_42">
+			<Desc>Cấp Kỹ Năng Nấu Nướng +1 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Quenching_1">
+			<Desc>Tốc độ Luyện Thể và xác suất Tiến Hóa Cấp Cao tăng đáng kể.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Tuna_1">
+			<Desc>Tăng nhẹ hiệu suất Hô Hấp</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_Tuna_2">
+			<Desc>Tăng đáng kể hiệu suất Hô Hấp</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_RecoveryPower_1">
+			<Desc>Tăng Khả năng Phục Hồi Tự Nhiên</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_VisionRadius_1">
+			<Desc>Tăng Phạm vi Cảm Ứng</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_ZhenEnginePower_1">
+			<Desc>Tăng đáng kể Sức Chịu Tải Trận Pháp.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_ShieldResistance_1">
+			<Desc>Tăng mạnh Kháng Sát Thương Tất Cả Thuộc Tính.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_ShieldResistance_2">
+			<Desc>Tăng mạnh Kháng Sát Thương Kim.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_ShieldResistance_3">
+			<Desc>Tăng mạnh Kháng Sát Thương Mộc.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_ShieldResistance_4">
+			<Desc>Tăng mạnh Kháng Sát Thương Thủy.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_ShieldResistance_5">
+			<Desc>Tăng mạnh Kháng Sát Thương Hỏa.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_ShieldResistance_6">
+			<Desc>Tăng mạnh Kháng Sát Thương Thổ.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_BasepracticeSpeed_1">
+			<Desc>Tăng nhẹ Tốc Độ Luyện Căn Cơ</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_BasepracticeSpeed_2">
+			<Desc>Tăng Tốc Độ Luyện Căn Cơ</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_BasepracticeSpeed_3">
+			<Desc>Tăng đáng kể Tốc Độ Luyện Căn Cơ</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_AbilityLvAddV_1">
+			<Desc>Giảm Thưởng Thành Tựu</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_AbilityLvAddV_2">
+			<Desc>Giảm Thưởng Thành Tựu</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_AbilityLvAddV_3">
+			<Desc>Tăng Thành Tựu</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_AbilityLvAddV_4">
+			<Desc>Tăng Thành Tựu</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Constant_AgeCostSpeed_1">
+			<Desc>Tăng tốc đáng kể Tốc độ Suy Giảm Tuổi Thọ.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Unstable_FabaoNum_1">
+			<Desc>Mở Khóa thêm 1 Ô Pháp Bảo</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Constant_Skills_1">
+			<Desc>Tất cả Cấp Kỹ Năng +2 (tăng giới hạn)</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Constant_Skills_2">
+			<Desc>Cấp Kỹ Năng Luyện Đan +5 (tăng giới hạn)</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Constant_Skills_3">
+			<Desc>Cấp Kỹ Năng Luyện Khí +5 (tăng giới hạn)</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Constant_Skills_4">
+			<Desc>Cấp Kỹ Năng Thủ Công +5 (tăng giới hạn)</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Constant_Skills_5">
+			<Desc>Cấp Kỹ Năng Giao Tiếp +5 (tăng giới hạn)</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Constant_Skills_6">
+			<Desc>Cấp Kỹ Năng Kiến Trúc +10</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Constant_Skills_7">
+			<Desc>Cấp Kỹ Năng Khai Thác +10</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Constant_Skills_8">
+			<Desc>Cấp Kỹ Năng Giao Tiếp -5</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Constant_Skills_9">
+			<Desc>Cấp Kỹ Năng Chiến Đấu +5 (tăng giới hạn)</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Constant_Skills_10">
+			<Desc>Cấp Kỹ Năng Cảm Ứng Khí +10</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Constant_Skills_11">
+			<Desc>Cấp Kỹ Năng Chiến Đấu -5</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Constant_Skills_12">
+			<Desc>Cấp Kỹ Năng Bảo Vệ +5 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Constant_Skills_13">
+			<Desc>Cấp Kỹ Năng Pháp Thuật +10 (tăng giới hạn)</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Constant_DeepPracticeSpeedSpecialCoefficient_2">
+			<Desc>Giảm mạnh Tốc độ Tu Luyện</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Constant_MaxAge_1">
+			<Desc>Tăng Giới hạn Tuổi Thọ</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Constant_ComfyTMin_1">
+			<Desc>Giảm Khả năng Chịu Nhiệt Độ Thấp</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Constant_NpcLingMaxValue_1">
+			<Desc>Tăng cơ bản Giới hạn Linh Khí</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Constant_Quenching_1">
+			<Desc>Tốc độ hô hấp, tốc độ luyện thể và xác suất tiến hóa cấp cao khi Luyện Thể giảm đáng kể.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Constant_Experience_1">
+			<Desc>Tốc độ phi hành, hệ số danh vọng, tốc độ thăm dò và giá trị tàng hình khi Thám Hiểm giảm đáng kể.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Constant_MindStateBaseValue_1">
+			<Desc>Giảm đáng kể Thưởng Tâm Cảnh cơ bản</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Constant_Handwork_1">
+			<Desc>Tốc độ cắt đá, rèn, chế tạo, may và thưởng chất lượng Thủ Công giảm mạnh.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Constant_ConsumeConstant_1">
+			<Desc>Nhân vật dễ bị đói, khát, và mệt mỏi hơn</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Constant_BasepracticeSpeedCoefficient_1">
+			<Desc>Tăng tạm thời Tốc độ Luyện Căn Cơ và Tu Luyện.</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Constant_BasepracticeSpeedCoefficient_2">
+			<Desc>Giảm đáng kể Tốc độ Luyện Căn Cơ và Tu Luyện</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Constant_IntelligenceSkillEXPConstant_1">
+			<Desc>Tăng Tốc Độ Học Hỏi</Desc>
+		</Text>
+		<Text Name="Modifier_Mutation_Constant_IntelligenceSkillEXPConstant_2">
+			<Desc>Giảm Tốc Độ Học Hỏi, và Cấp Kỹ Năng Khống Chế Pháp Bảo +5 (tăng giới hạn)</Desc>
+		</Text>
+	</List>
+</Texts>

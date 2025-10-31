@@ -1,0 +1,224 @@
+<Texts Type="Other">
+	<List>
+		<Text Name="SysTool_Fun1">
+			<DisplayName>Xúc Xắc</DisplayName>
+		</Text>
+		<Text Name="SysTool_Fun2">
+			<DisplayName>Chuông</DisplayName>
+		</Text>
+		<Text Name="SysTool_Fun3">
+			<DisplayName>Vòng Tay</DisplayName>
+		</Text>
+		<Text Name="SysTool_Fun4">
+			<DisplayName>Khăn Tay</DisplayName>
+		</Text>
+		<Text Name="SysTool_Fun5">
+			<DisplayName>Túi Thơm</DisplayName>
+		</Text>
+		<Text Name="SysTool_Fun6">
+			<DisplayName>Thẻ Thánh Huyền Thiên Thượng Đế</DisplayName>
+		</Text>
+		<Text Name="SysTool_WhiteHair">
+			<DisplayName>Tập Thơ Tóc Trắng</DisplayName>
+			<Desc>Lập tức tóc bạc trắng, tuổi thọ giảm 100 năm</Desc>
+		</Text>
+		<Text Name="SysTool_Axe">
+			<DisplayName>Rìu</DisplayName>
+			<Desc>Tăng 100% tốc độ đốn củi, tăng 100% sản lượng</Desc>
+		</Text>
+		<Text Name="SysTool_Pickaxe">
+			<DisplayName>Cuốc</DisplayName>
+			<Desc>Tăng 100% tốc độ khai thác, tăng 100% sản lượng</Desc>
+		</Text>
+		<Text Name="SysTool_Sickle">
+			<DisplayName>Liềm</DisplayName>
+			<Desc>Tăng 100% tốc độ canh tác, tăng 100% sản lượng</Desc>
+		</Text>
+		<Text Name="SysTool_Acupuncture">
+			<DisplayName>Châm Cứu</DisplayName>
+			<Desc>Tăng 100% tốc độ điều trị, tăng 100% hiệu quả điều trị</Desc>
+		</Text>
+		<Text Name="SysTool_Umbrella">
+			<DisplayName>Ô</DisplayName>
+			<Desc>Tăng 100% tốc độ phục hồi tinh thần</Desc>
+		</Text>
+		<Text Name="SysTool_LunHui1">
+			<DisplayName>Thế Giới Tươi Đẹp</DisplayName>
+			<Desc>Đời này kiếp này vận may vô biên</Desc>
+		</Text>
+		<Text Name="SysTool_LunHui_QiYuan1">
+			<DisplayName>Tâm Nguyện Cầu</DisplayName>
+			<Desc>Mang theo tâm nguyện cầu, những người xung quanh cảm thấy bình an vui vẻ.</Desc>
+		</Text>
+		<Text Name="SysTool_LunHui_QiYuan2">
+			<DisplayName>Kỳ Nguyện Chi Lực</DisplayName>
+		</Text>
+		<Text Name="SysTool_SP_BaiYuShi">
+			<DisplayName>Bạch Ngọc Thạch</DisplayName>
+			<Desc>Bị ảnh hưởng bởi ngọc bạch, khả năng hồi phục tăng gấp đôi.</Desc>
+		</Text>
+		<Text Name="SysTool_QingLianShan_SiXiang">
+			<DisplayName>Già Thiên</DisplayName>
+			<Desc>Che giấu thiên cơ, có thể không bị thiên kiếp quấy rối trong chín năm.</Desc>
+		</Text>
+		<Text Name="Modifier_Item_Yao_WolfAtk">
+			<DisplayName>Răng Nanh Của Yêu Lang</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_Yao_RabbitLuck">
+			<DisplayName>Chân Thỏ May Mắn</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_Yao_SnakeHanLin">
+			<DisplayName>Vảy Lạnh Của Yêu Xà</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_Yao_BearPiMao">
+			<DisplayName>Lông Cổ Của Hùng Yêu</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_Yao_TurtleKe">
+			<DisplayName>Mai Rùa Cứng Cáp</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_Yao_CattleJiao">
+			<DisplayName>Sừng Yêu Ngưu</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_Yao_TigerZhui">
+			<DisplayName>Hổ Vương Cốt</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_Yao_ChickenGuan">
+			<DisplayName>Kê Quán Vàng</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_DragonScale">
+			<DisplayName>Long Lân</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_BossFeng_HuoYu">
+			<DisplayName>Phượng Vũ</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_BossFeng_TouYu">
+			<DisplayName>Lông Đầu Phượng</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_BossLong_Jiao">
+			<DisplayName>Long Thiên Giác</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_BossZhuLong_TianLin">
+			<DisplayName>Lân Thiên Của Chúc Long</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_BossZhuLong_LongYu">
+			<DisplayName>Hỗn Độn Long Ngọc</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_BossLong_NiLin">
+			<DisplayName>Nghịch Lân Của Giao Long</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_BossFeng_HongYu">
+			<DisplayName>Phượng Hoàng Diễm Ngọc</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_TaiYiMiDian">
+			<DisplayName>Hiệu Ứng Mang Theo Bí Điển Thái Ất</DisplayName>
+		</Text>
+		<Text Name="SysTool_TaoFa_Desc">
+			<DisplayName>Tăng Khả Năng Lĩnh Hội Kỹ Năng Đấu Pháp</DisplayName>
+		</Text>
+		<Text Name="SysTool_JiaJu_Desc">
+			<DisplayName>Tăng Tốc Độ Xây Dựng</DisplayName>
+		</Text>
+		<Text Name="SysTool_CaiYao_Desc">
+			<DisplayName>Tăng Khả Năng Lĩnh Hội Kỹ Năng Y Thuật</DisplayName>
+		</Text>
+		<Text Name="SysTool_LianQi_Desc">
+			<DisplayName>Tăng Khả Năng Lĩnh Hội Kỹ Năng Chế Tạo Pháp Bảo</DisplayName>
+		</Text>
+		<Text Name="SysTool_LianDan_Desc">
+			<DisplayName>Tăng Khả Năng Lĩnh Hội Kỹ Năng Luyện Đan</DisplayName>
+		</Text>
+		<Text Name="SysTool_BuZhen_Desc">
+			<DisplayName>Tăng Khả Năng Lĩnh Hội Kỹ Năng Trận Pháp</DisplayName>
+		</Text>
+		<Text Name="SysTool_JianZao_Desc">
+			<DisplayName>Tăng Tốc Độ Xây Dựng</DisplayName>
+		</Text>
+		<Text Name="SysTool_ShouLie_Desc">
+			<DisplayName>Tăng Tốc Độ Săn Bắt</DisplayName>
+		</Text>
+		<Text Name="SysTool_GongZuo_Desc">
+			<DisplayName>Tăng Tốc Độ Làm Việc</DisplayName>
+		</Text>
+		<Text Name="SysTool_ZhongZhi_Desc">
+			<DisplayName>Tăng Khả Năng Lĩnh Hội Kỹ Năng Trồng Trọt</DisplayName>
+		</Text>
+		<Text Name="SysTool_CaiKuang_Desc">
+			<DisplayName>Tăng Khả Năng Lĩnh Hội Kỹ Năng Khai Thác</DisplayName>
+		</Text>
+		<Text Name="SysTool_YiShu_Desc">
+			<DisplayName>Tăng Khả Năng Lĩnh Hội Kỹ Năng Nghệ Thuật</DisplayName>
+		</Text>
+		<Text Name="SysTool_WeiYang_Desc">
+			<DisplayName>Tăng Tốc Độ Chăn Nuôi</DisplayName>
+		</Text>
+		<Text Name="SysTool_SheJiao_Desc">
+			<DisplayName>Tăng Khả Năng Lĩnh Hội Kỹ Năng Giao Tiếp</DisplayName>
+		</Text>
+		<Text Name="SysTool_LiaoLi_Desc">
+			<DisplayName>Tăng Khả Năng Lĩnh Hội Kỹ Năng Nấu Nướng</DisplayName>
+		</Text>
+		<Text Name="SysTool_FuYao_Desc">
+			<DisplayName>Tăng Khả Năng Hồi Phục Thể Lực</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_SP_Clothes1">
+			<DisplayName>Pháp Y 1</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_SP_Clothes2">
+			<DisplayName>Pháp Y 2</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_SP_Clothes3">
+			<DisplayName>Pháp Y 3</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_SP_Clothes4">
+			<DisplayName>Pháp Y 4</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_SP_Clothes5">
+			<DisplayName>Pháp Y 5</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_SP_Clothes6">
+			<DisplayName>Pháp Y 6</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_SP_Clothes7">
+			<DisplayName>Pháp Y 7</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_SP_Clothes8">
+			<DisplayName>Pháp Y 8</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_SP_Clothes9">
+			<DisplayName>Pháp Y 9</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_SP_Clothes10">
+			<DisplayName>Pháp Y 10</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_SP_Trousers1">
+			<DisplayName>Pháp Quần 1</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_SP_Trousers2">
+			<DisplayName>Pháp Quần 2</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_SP_Trousers3">
+			<DisplayName>Pháp Quần 3</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_SP_Trousers4">
+			<DisplayName>Pháp Quần 4</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_SP_Trousers5">
+			<DisplayName>Pháp Quần 5</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_SP_Trousers6">
+			<DisplayName>Pháp Quần 6</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_SP_Trousers7">
+			<DisplayName>Pháp Quần 7</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_SP_Trousers8">
+			<DisplayName>Pháp Quần 8</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_SP_Trousers9">
+			<DisplayName>Pháp Quần 9</DisplayName>
+		</Text>
+		<Text Name="Modifier_Item_SP_Trousers10">
+			<DisplayName>Pháp Quần 10</DisplayName>
+		</Text>
+	</List>
+</Texts>
